@@ -57,4 +57,4 @@
 
 ## 🟡 6 kyu
 ### JavaScript
-- [array.diff](./6-kyu/JavaScript/Array-diff.js)
+- [array.diff](./6-kyu/JavaScript/array-diff.js)
